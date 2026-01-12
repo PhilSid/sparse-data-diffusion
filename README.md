@@ -1,5 +1,5 @@
 # Sparse Data Diffusion
-[Sparse Data Diffusion](https://openreview.net/forum?id=O3OVn3NSRE) (SDD) is a sparsity-aware diffusion model that explicitly models exact zeros by jointly diffusing discrete Sparsity Bits with continuous variables, enabling more realistic generation of inherently sparse data.
+[Sparse Data Diffusion](https://arxiv.org/abs/2502.02448) (SDD) is a sparsity-aware diffusion model that explicitly models exact zeros by jointly diffusing discrete Sparsity Bits with continuous variables, enabling more realistic generation of inherently sparse data.
 
 This work also won the [Best Paper Award](https://openreview.net/forum?id=O3OVn3NSRE) at the [SimBioChem workshop](https://www.simbiochem.com/) at [EurIPS](https://eurips.cc/).
 
